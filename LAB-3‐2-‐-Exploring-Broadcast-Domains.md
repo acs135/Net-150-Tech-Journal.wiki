@@ -1,0 +1,1 @@
+In this lab I pinged a partner then analyzed the destination and source MAC addresses. I found wireshark to be very useful. I did not run into any problems doing this lab. ARP is used to discover a devices' MAC address based off its IP address by sending out a broadcast packet asking the whole network if they know the MAC address that corresponds to the IP address.
