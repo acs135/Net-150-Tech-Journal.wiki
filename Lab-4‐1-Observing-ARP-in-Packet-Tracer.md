@@ -1,0 +1,1 @@
+In this lab I set up a very basic lan consisting of 4 PCs and a switch, I then confirmed connectivity between all of the PCs and observed the mac address table inside the switch. The switch command "show mac-address-table" will be useful in the future for troubleshooting switches. I did not run into any problems doing the lab. 
