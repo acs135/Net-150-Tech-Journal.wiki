@@ -1,0 +1,1 @@
+In this lab I set up a basic subnetted network consisting of 3 routers connected through serial connections, a switch for each router, and 2 PCs for each switch. I subnetted the network using a /27 netmask and used RIP to connect the routers together. Being able to configure RIP through the GUI is a useful feature. I did not run into any problems during the lab. 
